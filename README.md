@@ -1,16 +1,34 @@
-## Hi there 👋
+### Hi, I'm Ali Mohammad Rajput (`AMRajput`) 👋
 
-<!--
-**alimohammadrajput/alimohammadrajput** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BS Cybersecurity** student at DHA Suffa University, Karachi · **Team Lead @ BLACKSTROKE**  
+Focused on **SOC Operations**, **Ethical Hacking**, **Networking (CCNA)**, and **CTF competitions**.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ali-mohammad-rajput)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-AMRajput-212C42?style=for-the-badge)](https://tryhackme.com/p/AMRajput)
+![Discord](https://img.shields.io/badge/Discord-__amrajput__-5865F2?style=for-the-badge)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Currently Working On
+- Uploading lab reports & documentation from my **SOC Analyst**, **Ethical Hacking**, and **CCNA Networking** internship tracks
+- Preparing a structured **`ctf-writeups`** repository for upcoming competition solves and upsolves
+- Building foundational **Python** and **DSA (C++)** skills alongside **CompTIA Security+** prep
+
+#### Labs, Tools & Core Focus
+- **SOC & Monitoring:** Splunk · LetsDefend · Log analysis & alert triage
+- **Offensive & Recon:** Kali Linux · Nmap · Enum4linux · Metasploit · OSINT · TryHackMe
+- **Networking:** Cisco Packet Tracer (VLANs, EtherChannel, HSRP, OSPF, NAT, DHCP) · Linux CLI
+
+#### CTF Highlights (2026)
+| Competition | Result | Role / Notes |
+| :--- | :--- | :--- |
+| **TechBiz Security CTF 0.1** | **3rd Place (Nationwide)** | Solo (`AMRajput`) · 12/12 solved (3,330 pts) |
+| **SuperComp 2026** *(Bahria Univ.)* | **5th Place** | Team Lead · `BLACKSTROKE` |
+| **E33-CYBERSTRIX 2026** *(DSU)* | **5th Place** | Team Lead · `BLACKSTROKE` |
+| **HACK THE WEB CTF 2026** | **180 / 1,263** | Solo (`AMRajput`) |
+| **CyberSENTS CTF 3.0** *(NED Univ.)* | **26th Place** | Team Lead · `BLACKSTROKE` |
+| **SecLeaf Q4 Operations CTF** | **185th Place** | Team Lead · `Cyphrion` |
+
+#### Certifications & Courses
+- **Google Cybersecurity Professional Certificate** *(In Progress)* — completed *Foundations of Cybersecurity* & *Play It Safe: Manage Security Risks*
+- **3rd Place Certificate** — TechBiz Security CTF 0.1
