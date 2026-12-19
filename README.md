@@ -9,10 +9,13 @@ Focused on **SOC Operations**, **Ethical Hacking**, **Networking (CCNA)**, and *
 
 ---
 
+#### Featured Repositories
+- **[techbiz-cybersecurity-internship](https://github.com/alimohammadrajput/techbiz-cybersecurity-internship)** — Completed lab reports (54 task PDFs), Splunk capstone log (`web-srv-01`), and Cisco Packet Tracer (`.pkt`) files across SOC Analyst, Ethical Hacking, and CCNA tracks.
+- **[ctf-writeups](https://github.com/alimohammadrajput/ctf-writeups)** — Post-event competition recaps (including TechBiz Security CTF 0.1 — 3rd Place Nationwide) and a standardized writeup template for upcoming solves.
+
 #### Currently Working On
-- Uploading lab reports & documentation from my **SOC Analyst**, **Ethical Hacking**, and **CCNA Networking** internship tracks
-- Preparing a structured **`ctf-writeups`** repository for upcoming competition solves and upsolves
 - Building foundational **Python** and **DSA (C++)** skills alongside **CompTIA Security+** prep
+- Adding live competition notes and upsolves to [`ctf-writeups`](https://github.com/alimohammadrajput/ctf-writeups)
 
 #### Labs, Tools & Core Focus
 - **SOC & Monitoring:** Splunk · LetsDefend · Log analysis & alert triage
