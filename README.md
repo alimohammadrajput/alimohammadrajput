@@ -11,7 +11,7 @@ Focused on **SOC Operations**, **Ethical Hacking**, **Networking (CCNA)**, and *
 
 #### Featured Repositories
 - **[techbiz-cybersecurity-internship](https://github.com/alimohammadrajput/techbiz-cybersecurity-internship)** — Completed lab reports (54 task PDFs), Splunk capstone log (`web-srv-01`), and Cisco Packet Tracer (`.pkt`) files across SOC Analyst, Ethical Hacking, and CCNA tracks.
-- **[ctf-writeups](https://github.com/alimohammadrajput/ctf-writeups)** — Post-event competition recaps (including TechBiz Security CTF 0.1 — 3rd Place Nationwide) and a standardized writeup template for upcoming solves.
+- **[ctf-writeups](https://github.com/alimohammadrajput/ctf-writeups)** — Post-event writeups and recaps (including TechBiz Security CTF 0.1 — 3rd Place Nationwide, and CTF TEKNOFEST 4.0 × AIRICE) plus a standardized writeup template.
 
 #### Currently Working On
 - Building foundational **Python** and **DSA (C++)** skills alongside **CompTIA Security+** prep
@@ -28,6 +28,7 @@ Focused on **SOC Operations**, **Ethical Hacking**, **Networking (CCNA)**, and *
 | **TechBiz Security CTF 0.1** | **3rd Place (Nationwide)** | Solo (`AMRajput`) · 12/12 solved (3,330 pts) |
 | **SuperComp 2026** *(Bahria Univ.)* | **5th Place** | Team Lead · `BLACKSTROKE` |
 | **E33-CYBERSTRIX 2026** *(DSU)* | **5th Place** | Team Lead · `BLACKSTROKE` |
+| **CTF TEKNOFEST 4.0 × AIRICE** *(Air Univ.)* | **13th Place** | Team Lead · `BLACKSTROKE` · 230 pts (160 individual) |
 | **HACK THE WEB CTF 2026** | **180 / 1,263** | Solo (`AMRajput`) |
 | **CyberSENTS CTF 3.0** *(NED Univ.)* | **26th Place** | Team Lead · `BLACKSTROKE` |
 | **SecLeaf Q4 Operations CTF** | **185th Place** | Team Lead · `Cyphrion` |
