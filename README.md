@@ -4,7 +4,7 @@
 Focused on **SOC Operations**, **Ethical Hacking**, **Networking (CCNA)**, and **CTF competitions**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ali-mohammad-rajput)
-[![X](https://img.shields.io/badge/X-@__AMRajput__-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/_AMRajput_)
+[![X](https://img.shields.io/badge/X-@__AMRajput__-000000?style=for-the-badge)](https://x.com/_AMRajput_)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-AMRajput-212C42?style=for-the-badge)](https://tryhackme.com/p/AMRajput)
 ![Discord](https://img.shields.io/badge/Discord-__amrajput__-5865F2?style=for-the-badge)
 
